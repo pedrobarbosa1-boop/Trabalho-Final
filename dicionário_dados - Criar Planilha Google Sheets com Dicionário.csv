@@ -1,0 +1,18 @@
+Tabela,Coluna (Atributo),Tipo de Dado (PostgreSQL),Chave,Descrição
+clientes,id_cliente,INTEGER,PK,Identificador do cliente
+clientes,nome_completo,VARCHAR,,Nome completo do cliente
+clientes,email,VARCHAR,UK,E-mail do cliente
+clientes,cpf,VARCHAR,,Cadastro de Pessoa Física 
+clientes,data_cadastro,DATE,,Data em que o cliente foi registrado
+pedidos,id_pedido,INTEGER,PK,Identificador único do pedido
+pedidos,data_pedido,DATE,,Data da realização da compra
+pedidos,status,VARCHAR,,"Situação atual (ex: entregue, preparação e em transporte)"
+pedidos,valor_total,REAL,,Valor total do pedido
+pedidos,id_cliente,INTEGER,FK,Referência ao cliente 
+produtos,id_produto,INTEGER,PK,Identificador único do produto
+produtos,nome,VARCHAR,,Nome comercial do produto
+produtos,descricao,VARCHAR,,Descrição detalhada técnica ou comercial
+produtos,preco_atual,REAL,,Preço unitário vigente 
+produtos,estoque_disponivel,INTEGER,,Quantidade física disponível no armazém
+itens_pedido,id_pedido,INTEGER,"PK, FK",Referência ao pedido (Chave Composta)
+itens_pedido,id_produto,INTEGER,"PK, FK",Referência ao produto (Chave Composta)

@@ -1,0 +1,501 @@
+id_produto,nome,descricao,preço_atual,estoque_disponível
+P100001,Tênis Minimalista Sem Fio,Durabilidade extrema com acabamento de primeira linha.,2408.22,53
+P100002,Tênis Ergonômico 4K,Durabilidade extrema com acabamento de primeira linha.,467.39,84
+P100003,Cadeira Premium Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,3630.73,97
+P100004,Fone de Ouvido Vintage de Couro,Ideal para quem busca conforto e estilo no dia a dia.,4348.39,38
+P100005,Mochila Minimalista de Alumínio,Durabilidade extrema com acabamento de primeira linha.,2811.49,15
+P100006,Smartphone Vintage Mecânico,Design moderno que combina com qualquer ambiente.,3017.45,107
+P100007,Tênis Minimalista Dobrável,Durabilidade extrema com acabamento de primeira linha.,4916.31,95
+P100008,Cadeira Vintage Digital,Durabilidade extrema com acabamento de primeira linha.,3666.91,15
+P100009,Relógio Smart Digital,Durabilidade extrema com acabamento de primeira linha.,4137.64,185
+P100010,Teclado Minimalista Ecológico,Alta tecnologia e performance para usuários exigentes.,4116.53,17
+P100011,Mochila Profissional Ecológico,Durabilidade extrema com acabamento de primeira linha.,2570.52,13
+P100012,Cadeira Ultra de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,2195.23,26
+P100013,Monitor Ultra de Couro,A escolha perfeita para otimizar sua rotina de trabalho.,4649.86,77
+P100014,Mochila Profissional de Alumínio,Durabilidade extrema com acabamento de primeira linha.,2080.51,152
+P100015,Mochila Gamer 4K,Durabilidade extrema com acabamento de primeira linha.,2673.43,161
+P100016,Monitor Profissional Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,1188.72,90
+P100017,Mochila Portátil Automático,Alta tecnologia e performance para usuários exigentes.,3204.65,166
+P100018,Cafeteira Portátil Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,2037.84,96
+P100019,Relógio Smart Automático,Design moderno que combina com qualquer ambiente.,1399.75,63
+P100020,Cafeteira Ergonômico 4K,Alta tecnologia e performance para usuários exigentes.,2635.87,28
+P100021,Mochila Profissional Mecânico,Durabilidade extrema com acabamento de primeira linha.,3564.34,52
+P100022,Cadeira Profissional de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,692.49,72
+P100023,Smartphone Vintage Dobrável,Design moderno que combina com qualquer ambiente.,1680.56,159
+P100024,Cafeteira Profissional 4K,A escolha perfeita para otimizar sua rotina de trabalho.,4363.92,57
+P100025,Mochila Minimalista de Couro,Durabilidade extrema com acabamento de primeira linha.,2697.31,10
+P100026,Cadeira Premium de Couro,Design moderno que combina com qualquer ambiente.,934.55,21
+P100027,Tênis Vintage Mecânico,Durabilidade extrema com acabamento de primeira linha.,1013.29,138
+P100028,Smartphone Smart de Alumínio,Alta tecnologia e performance para usuários exigentes.,3364.26,182
+P100029,Cadeira Ultra Digital,Durabilidade extrema com acabamento de primeira linha.,573.69,158
+P100030,Teclado Blindado de Alumínio,Durabilidade extrema com acabamento de primeira linha.,1561.96,173
+P100031,Mochila Ultra Mecânico,Design moderno que combina com qualquer ambiente.,1676.85,173
+P100032,Fone de Ouvido Minimalista Digital,Design moderno que combina com qualquer ambiente.,578.06,196
+P100033,Cadeira Smart Automático,Design moderno que combina com qualquer ambiente.,1070.4,45
+P100034,Smartphone Ergonômico de Couro,Alta tecnologia e performance para usuários exigentes.,4004.81,99
+P100035,Relógio Ultra Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,4173.47,14
+P100036,Monitor Ergonômico Automático,Design moderno que combina com qualquer ambiente.,285.35,139
+P100037,Teclado Portátil Automático,Alta tecnologia e performance para usuários exigentes.,4018.38,80
+P100038,Relógio Profissional Digital,Alta tecnologia e performance para usuários exigentes.,2015.17,112
+P100039,Cafeteira Vintage de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,454.34,122
+P100040,Fone de Ouvido Profissional de Couro,Alta tecnologia e performance para usuários exigentes.,344.97,66
+P100041,Tênis Ultra Automático,A escolha perfeita para otimizar sua rotina de trabalho.,329.02,177
+P100042,Tênis Smart de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,1548.83,197
+P100043,Relógio Gamer Automático,Alta tecnologia e performance para usuários exigentes.,1297.54,195
+P100044,Fone de Ouvido Ergonômico de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,4534.92,162
+P100045,Luminária Vintage de Couro,Ideal para quem busca conforto e estilo no dia a dia.,2191.34,156
+P100046,Monitor Vintage Digital,Durabilidade extrema com acabamento de primeira linha.,2603.41,139
+P100047,Tênis Gamer de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,2575.4,109
+P100048,Fone de Ouvido Ultra Sem Fio,Durabilidade extrema com acabamento de primeira linha.,2943.57,157
+P100049,Teclado Blindado Sem Fio,Design moderno que combina com qualquer ambiente.,917.07,90
+P100050,Tênis Premium Automático,Ideal para quem busca conforto e estilo no dia a dia.,2630.57,163
+P100051,Tênis Minimalista Automático,Alta tecnologia e performance para usuários exigentes.,2572.21,74
+P100052,Cafeteira Blindado Dobrável,Alta tecnologia e performance para usuários exigentes.,3426.02,165
+P100053,Mochila Gamer de Couro,Alta tecnologia e performance para usuários exigentes.,1766.92,57
+P100054,Cafeteira Portátil de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,778.07,164
+P100055,Relógio Vintage 4K,Alta tecnologia e performance para usuários exigentes.,3243.8,150
+P100056,Tênis Smart Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,221.15,10
+P100057,Cadeira Premium Mecânico,Durabilidade extrema com acabamento de primeira linha.,4788.16,25
+P100058,Monitor Premium 4K,Design moderno que combina com qualquer ambiente.,4980.75,57
+P100059,Fone de Ouvido Smart Ecológico,Design moderno que combina com qualquer ambiente.,360.25,140
+P100060,Smartphone Gamer Mecânico,Design moderno que combina com qualquer ambiente.,4040.9,119
+P100061,Teclado Premium Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,3911.92,161
+P100062,Smartphone Minimalista Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,195.89,124
+P100063,Monitor Profissional Automático,A escolha perfeita para otimizar sua rotina de trabalho.,985.44,164
+P100064,Mochila Smart Sem Fio,Design moderno que combina com qualquer ambiente.,939.01,128
+P100065,Mochila Gamer Sem Fio,Design moderno que combina com qualquer ambiente.,2125.76,140
+P100066,Mochila Portátil de Couro,Durabilidade extrema com acabamento de primeira linha.,1726.44,127
+P100067,Cafeteira Minimalista de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,1810.73,179
+P100068,Fone de Ouvido Gamer 4K,Ideal para quem busca conforto e estilo no dia a dia.,1008.48,160
+P100069,Smartphone Blindado Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,2550.39,80
+P100070,Cadeira Ultra Mecânico,Durabilidade extrema com acabamento de primeira linha.,1799.01,28
+P100071,Mochila Ultra Dobrável,Durabilidade extrema com acabamento de primeira linha.,3778.21,100
+P100072,Mochila Blindado Automático,Ideal para quem busca conforto e estilo no dia a dia.,3842.97,23
+P100073,Smartphone Premium 4K,Ideal para quem busca conforto e estilo no dia a dia.,1483.83,40
+P100074,Luminária Profissional Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,376.34,197
+P100075,Teclado Premium 4K,Alta tecnologia e performance para usuários exigentes.,4581.87,134
+P100076,Luminária Gamer Dobrável,Alta tecnologia e performance para usuários exigentes.,4415.84,37
+P100077,Teclado Gamer Digital,Durabilidade extrema com acabamento de primeira linha.,3514.28,187
+P100078,Mochila Blindado Sem Fio,Durabilidade extrema com acabamento de primeira linha.,4226.81,143
+P100079,Teclado Vintage 4K,Ideal para quem busca conforto e estilo no dia a dia.,4446.65,45
+P100080,Monitor Profissional de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,1862.78,17
+P100081,Relógio Vintage de Couro,Alta tecnologia e performance para usuários exigentes.,114.38,131
+P100082,Fone de Ouvido Minimalista Ecológico,Design moderno que combina com qualquer ambiente.,4356.02,123
+P100083,Fone de Ouvido Portátil Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,4348.09,103
+P100084,Mochila Smart de Alumínio,Design moderno que combina com qualquer ambiente.,1430.63,104
+P100085,Smartphone Ergonômico Dobrável,Durabilidade extrema com acabamento de primeira linha.,964.91,21
+P100086,Mochila Ergonômico de Couro,Ideal para quem busca conforto e estilo no dia a dia.,4624.8,52
+P100087,Monitor Ultra Digital,Durabilidade extrema com acabamento de primeira linha.,3151.08,197
+P100088,Luminária Gamer de Couro,Design moderno que combina com qualquer ambiente.,631.24,103
+P100089,Cadeira Gamer de Veludo,Alta tecnologia e performance para usuários exigentes.,2758.44,110
+P100090,Luminária Ergonômico de Couro,A escolha perfeita para otimizar sua rotina de trabalho.,1804.96,167
+P100091,Cadeira Blindado Digital,A escolha perfeita para otimizar sua rotina de trabalho.,363.95,132
+P100092,Tênis Vintage 4K,Alta tecnologia e performance para usuários exigentes.,4190.51,100
+P100093,Luminária Vintage Digital,Ideal para quem busca conforto e estilo no dia a dia.,3505.93,25
+P100094,Mochila Profissional Dobrável,Durabilidade extrema com acabamento de primeira linha.,1424.76,190
+P100095,Smartphone Premium Sem Fio,Alta tecnologia e performance para usuários exigentes.,1053.61,47
+P100096,Tênis Gamer Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,4065.72,57
+P100097,Mochila Profissional Automático,Ideal para quem busca conforto e estilo no dia a dia.,4593.63,104
+P100098,Smartphone Blindado de Alumínio,Design moderno que combina com qualquer ambiente.,2255.18,88
+P100099,Smartphone Minimalista Ecológico,Alta tecnologia e performance para usuários exigentes.,4113.66,86
+P100100,Teclado Ergonômico Digital,Durabilidade extrema com acabamento de primeira linha.,3634.32,66
+P100101,Teclado Ergonômico de Veludo,Alta tecnologia e performance para usuários exigentes.,4310.52,176
+P100102,Fone de Ouvido Portátil de Veludo,Design moderno que combina com qualquer ambiente.,1958.59,129
+P100103,Teclado Profissional 4K,A escolha perfeita para otimizar sua rotina de trabalho.,946.52,107
+P100104,Tênis Portátil Sem Fio,Ideal para quem busca conforto e estilo no dia a dia.,3419.25,106
+P100105,Monitor Premium Dobrável,Durabilidade extrema com acabamento de primeira linha.,4903.27,157
+P100106,Luminária Portátil Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,1663.05,140
+P100107,Luminária Smart de Alumínio,Alta tecnologia e performance para usuários exigentes.,2848.1,41
+P100108,Cafeteira Gamer Digital,A escolha perfeita para otimizar sua rotina de trabalho.,2182.4,27
+P100109,Cadeira Gamer Automático,Design moderno que combina com qualquer ambiente.,2344.84,143
+P100110,Tênis Minimalista 4K,Ideal para quem busca conforto e estilo no dia a dia.,1417.75,21
+P100111,Smartphone Vintage Sem Fio,Alta tecnologia e performance para usuários exigentes.,4634.71,38
+P100112,Fone de Ouvido Ultra Digital,Ideal para quem busca conforto e estilo no dia a dia.,1614.45,72
+P100113,Fone de Ouvido Profissional 4K,Ideal para quem busca conforto e estilo no dia a dia.,4698.41,82
+P100114,Tênis Premium de Alumínio,Durabilidade extrema com acabamento de primeira linha.,1178.55,200
+P100115,Monitor Gamer de Couro,Alta tecnologia e performance para usuários exigentes.,780.77,128
+P100116,Mochila Blindado Ecológico,Durabilidade extrema com acabamento de primeira linha.,921.56,32
+P100117,Luminária Ergonômico de Veludo,Alta tecnologia e performance para usuários exigentes.,1312.44,88
+P100118,Cafeteira Gamer Sem Fio,Ideal para quem busca conforto e estilo no dia a dia.,2795.12,168
+P100119,Teclado Vintage de Couro,Alta tecnologia e performance para usuários exigentes.,897.5,68
+P100120,Fone de Ouvido Minimalista Automático,Alta tecnologia e performance para usuários exigentes.,3682.06,53
+P100121,Tênis Ergonômico Ecológico,Alta tecnologia e performance para usuários exigentes.,3603.84,92
+P100122,Smartphone Ergonômico Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,3868.2,71
+P100123,Cafeteira Premium 4K,Durabilidade extrema com acabamento de primeira linha.,4244.53,51
+P100124,Cadeira Vintage de Veludo,Alta tecnologia e performance para usuários exigentes.,2523.81,45
+P100125,Tênis Portátil Mecânico,Ideal para quem busca conforto e estilo no dia a dia.,1733.24,199
+P100126,Fone de Ouvido Premium Digital,Design moderno que combina com qualquer ambiente.,1808.89,13
+P100127,Tênis Portátil Dobrável,Alta tecnologia e performance para usuários exigentes.,4900.98,58
+P100128,Cadeira Minimalista Dobrável,Ideal para quem busca conforto e estilo no dia a dia.,1731.0,39
+P100129,Smartphone Blindado 4K,A escolha perfeita para otimizar sua rotina de trabalho.,4810.39,196
+P100130,Luminária Premium 4K,Design moderno que combina com qualquer ambiente.,465.54,78
+P100131,Cafeteira Ergonômico Automático,Alta tecnologia e performance para usuários exigentes.,438.69,197
+P100132,Tênis Ergonômico de Couro,Alta tecnologia e performance para usuários exigentes.,2728.12,191
+P100133,Teclado Gamer de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,1660.5,24
+P100134,Relógio Vintage Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,3748.64,132
+P100135,Tênis Minimalista de Couro,Alta tecnologia e performance para usuários exigentes.,3593.7,146
+P100136,Monitor Vintage Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,2178.28,63
+P100137,Smartphone Profissional Sem Fio,Alta tecnologia e performance para usuários exigentes.,2884.36,46
+P100138,Teclado Ultra de Couro,Ideal para quem busca conforto e estilo no dia a dia.,3194.21,118
+P100139,Smartphone Ergonômico 4K,Durabilidade extrema com acabamento de primeira linha.,3609.29,27
+P100140,Cafeteira Profissional Mecânico,Ideal para quem busca conforto e estilo no dia a dia.,1287.21,74
+P100141,Relógio Ergonômico Automático,Design moderno que combina com qualquer ambiente.,3809.39,61
+P100142,Teclado Premium de Veludo,Design moderno que combina com qualquer ambiente.,3295.69,30
+P100143,Fone de Ouvido Ergonômico Ecológico,A escolha perfeita para otimizar sua rotina de trabalho.,415.55,67
+P100144,Cafeteira Premium Automático,Durabilidade extrema com acabamento de primeira linha.,2621.24,44
+P100145,Cadeira Portátil Digital,Design moderno que combina com qualquer ambiente.,1487.68,60
+P100146,Teclado Vintage de Veludo,Alta tecnologia e performance para usuários exigentes.,1667.6,185
+P100147,Fone de Ouvido Minimalista de Alumínio,Alta tecnologia e performance para usuários exigentes.,808.42,14
+P100148,Fone de Ouvido Vintage 4K,Durabilidade extrema com acabamento de primeira linha.,4772.1,105
+P100149,Mochila Minimalista Sem Fio,Durabilidade extrema com acabamento de primeira linha.,1874.2,167
+P100150,Teclado Portátil Dobrável,Ideal para quem busca conforto e estilo no dia a dia.,459.94,31
+P100151,Fone de Ouvido Vintage Dobrável,Durabilidade extrema com acabamento de primeira linha.,695.94,187
+P100152,Smartphone Ergonômico Sem Fio,Alta tecnologia e performance para usuários exigentes.,4571.85,75
+P100153,Cafeteira Minimalista Ecológico,Alta tecnologia e performance para usuários exigentes.,3658.88,92
+P100154,Mochila Minimalista Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,4605.68,124
+P100155,Smartphone Ergonômico de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,2107.05,137
+P100156,Luminária Ergonômico Ecológico,Durabilidade extrema com acabamento de primeira linha.,1333.24,157
+P100157,Luminária Minimalista Digital,Ideal para quem busca conforto e estilo no dia a dia.,898.28,152
+P100158,Relógio Ergonômico Digital,Ideal para quem busca conforto e estilo no dia a dia.,1164.24,115
+P100159,Smartphone Portátil Automático,Alta tecnologia e performance para usuários exigentes.,3164.53,37
+P100160,Tênis Gamer Mecânico,Alta tecnologia e performance para usuários exigentes.,4635.19,61
+P100161,Cadeira Vintage de Couro,Durabilidade extrema com acabamento de primeira linha.,2276.24,60
+P100162,Monitor Portátil Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,2846.73,80
+P100163,Teclado Ultra de Veludo,Alta tecnologia e performance para usuários exigentes.,4588.37,95
+P100164,Luminária Blindado de Couro,A escolha perfeita para otimizar sua rotina de trabalho.,3112.71,94
+P100165,Luminária Gamer Automático,A escolha perfeita para otimizar sua rotina de trabalho.,271.84,29
+P100166,Luminária Gamer Digital,Ideal para quem busca conforto e estilo no dia a dia.,3668.88,173
+P100167,Monitor Minimalista 4K,Design moderno que combina com qualquer ambiente.,3693.89,171
+P100168,Smartphone Premium de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,171.83,150
+P100169,Relógio Blindado de Veludo,Design moderno que combina com qualquer ambiente.,4660.89,117
+P100170,Cadeira Blindado 4K,Ideal para quem busca conforto e estilo no dia a dia.,4589.2,77
+P100171,Monitor Vintage Sem Fio,Alta tecnologia e performance para usuários exigentes.,4236.9,80
+P100172,Mochila Portátil de Veludo,Durabilidade extrema com acabamento de primeira linha.,659.37,56
+P100173,Relógio Portátil Digital,Ideal para quem busca conforto e estilo no dia a dia.,3550.4,53
+P100174,Relógio Premium Digital,Alta tecnologia e performance para usuários exigentes.,4274.54,182
+P100175,Monitor Ergonômico Digital,Durabilidade extrema com acabamento de primeira linha.,2341.15,143
+P100176,Cafeteira Portátil de Couro,Alta tecnologia e performance para usuários exigentes.,2480.4,129
+P100177,Cadeira Premium Digital,Durabilidade extrema com acabamento de primeira linha.,4786.82,179
+P100178,Cadeira Smart Mecânico,Alta tecnologia e performance para usuários exigentes.,1873.17,157
+P100179,Tênis Minimalista Digital,Durabilidade extrema com acabamento de primeira linha.,2302.5,77
+P100180,Cadeira Ergonômico de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,3643.55,93
+P100181,Cadeira Profissional Sem Fio,Durabilidade extrema com acabamento de primeira linha.,1399.32,59
+P100182,Smartphone Portátil Dobrável,Alta tecnologia e performance para usuários exigentes.,3285.69,118
+P100183,Cadeira Smart de Couro,Durabilidade extrema com acabamento de primeira linha.,4117.16,28
+P100184,Mochila Portátil de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,1484.83,15
+P100185,Monitor Portátil Digital,Ideal para quem busca conforto e estilo no dia a dia.,220.66,130
+P100186,Cafeteira Minimalista Automático,A escolha perfeita para otimizar sua rotina de trabalho.,4577.43,134
+P100187,Cafeteira Blindado Sem Fio,Design moderno que combina com qualquer ambiente.,1753.11,83
+P100188,Mochila Ultra de Couro,Alta tecnologia e performance para usuários exigentes.,4213.73,15
+P100189,Monitor Vintage Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,164.92,138
+P100190,Tênis Smart 4K,Ideal para quem busca conforto e estilo no dia a dia.,3170.74,48
+P100191,Mochila Ultra de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,868.02,75
+P100192,Mochila Ergonômico Digital,Ideal para quem busca conforto e estilo no dia a dia.,110.6,95
+P100193,Cadeira Ergonômico Dobrável,Design moderno que combina com qualquer ambiente.,841.44,180
+P100194,Teclado Ultra Digital,Alta tecnologia e performance para usuários exigentes.,3406.95,133
+P100195,Smartphone Smart Digital,A escolha perfeita para otimizar sua rotina de trabalho.,2553.97,173
+P100196,Luminária Vintage Dobrável,Durabilidade extrema com acabamento de primeira linha.,1513.5,159
+P100197,Relógio Ergonômico Sem Fio,Ideal para quem busca conforto e estilo no dia a dia.,225.87,82
+P100198,Monitor Premium de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,1021.41,111
+P100199,Mochila Portátil Mecânico,Design moderno que combina com qualquer ambiente.,4283.73,76
+P100200,Tênis Ultra 4K,Alta tecnologia e performance para usuários exigentes.,709.78,169
+P100201,Monitor Blindado Automático,Durabilidade extrema com acabamento de primeira linha.,4171.55,155
+P100202,Smartphone Smart de Veludo,Design moderno que combina com qualquer ambiente.,2339.71,45
+P100203,Luminária Vintage Mecânico,Alta tecnologia e performance para usuários exigentes.,4683.84,59
+P100204,Luminária Blindado Ecológico,A escolha perfeita para otimizar sua rotina de trabalho.,2552.64,175
+P100205,Relógio Gamer de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,816.41,143
+P100206,Mochila Profissional Digital,Ideal para quem busca conforto e estilo no dia a dia.,1758.63,184
+P100207,Tênis Profissional Digital,Design moderno que combina com qualquer ambiente.,1440.54,107
+P100208,Teclado Ergonômico 4K,Alta tecnologia e performance para usuários exigentes.,3600.88,170
+P100209,Luminária Profissional de Veludo,Durabilidade extrema com acabamento de primeira linha.,3061.86,58
+P100210,Fone de Ouvido Ergonômico Digital,Alta tecnologia e performance para usuários exigentes.,2470.13,27
+P100211,Cafeteira Profissional de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,698.92,64
+P100212,Teclado Blindado Dobrável,Alta tecnologia e performance para usuários exigentes.,1708.21,23
+P100213,Smartphone Minimalista Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,915.01,97
+P100214,Monitor Portátil Ecológico,A escolha perfeita para otimizar sua rotina de trabalho.,4613.96,153
+P100215,Relógio Ergonômico de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,1346.36,137
+P100216,Monitor Gamer de Veludo,Alta tecnologia e performance para usuários exigentes.,3359.44,186
+P100217,Monitor Blindado Digital,Ideal para quem busca conforto e estilo no dia a dia.,1520.01,85
+P100218,Teclado Gamer Dobrável,Ideal para quem busca conforto e estilo no dia a dia.,1749.31,116
+P100219,Smartphone Vintage de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,2090.53,125
+P100220,Fone de Ouvido Portátil Sem Fio,Durabilidade extrema com acabamento de primeira linha.,927.76,67
+P100221,Fone de Ouvido Vintage Automático,A escolha perfeita para otimizar sua rotina de trabalho.,2373.41,118
+P100222,Mochila Gamer Digital,Durabilidade extrema com acabamento de primeira linha.,4983.52,12
+P100223,Mochila Profissional de Couro,Design moderno que combina com qualquer ambiente.,991.83,34
+P100224,Cafeteira Portátil Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,251.89,62
+P100225,Tênis Premium Dobrável,Alta tecnologia e performance para usuários exigentes.,4083.31,67
+P100226,Relógio Smart de Veludo,Durabilidade extrema com acabamento de primeira linha.,1221.13,195
+P100227,Tênis Vintage Ecológico,Design moderno que combina com qualquer ambiente.,835.6,38
+P100228,Smartphone Profissional de Veludo,Durabilidade extrema com acabamento de primeira linha.,1096.45,56
+P100229,Smartphone Ultra 4K,Alta tecnologia e performance para usuários exigentes.,3840.31,31
+P100230,Monitor Minimalista Automático,A escolha perfeita para otimizar sua rotina de trabalho.,4545.48,91
+P100231,Tênis Ultra Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,2293.34,22
+P100232,Monitor Portátil 4K,Design moderno que combina com qualquer ambiente.,3940.93,107
+P100233,Smartphone Blindado Mecânico,Design moderno que combina com qualquer ambiente.,50.74,80
+P100234,Luminária Blindado Sem Fio,Alta tecnologia e performance para usuários exigentes.,3831.11,68
+P100235,Fone de Ouvido Blindado Ecológico,A escolha perfeita para otimizar sua rotina de trabalho.,4511.27,94
+P100236,Monitor Gamer Digital,Durabilidade extrema com acabamento de primeira linha.,4295.87,61
+P100237,Relógio Blindado Ecológico,Durabilidade extrema com acabamento de primeira linha.,2276.66,30
+P100238,Tênis Gamer de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,4591.17,160
+P100239,Relógio Premium Dobrável,Durabilidade extrema com acabamento de primeira linha.,1265.08,117
+P100240,Fone de Ouvido Profissional Digital,Alta tecnologia e performance para usuários exigentes.,4496.73,150
+P100241,Teclado Gamer Sem Fio,Design moderno que combina com qualquer ambiente.,3664.71,128
+P100242,Teclado Smart Ecológico,Alta tecnologia e performance para usuários exigentes.,4721.7,62
+P100243,Luminária Minimalista de Couro,Design moderno que combina com qualquer ambiente.,1273.11,15
+P100244,Luminária Minimalista Automático,Design moderno que combina com qualquer ambiente.,3614.88,161
+P100245,Relógio Minimalista Dobrável,Durabilidade extrema com acabamento de primeira linha.,3911.85,168
+P100246,Luminária Profissional Ecológico,Alta tecnologia e performance para usuários exigentes.,3532.48,78
+P100247,Teclado Vintage Automático,Durabilidade extrema com acabamento de primeira linha.,1026.79,74
+P100248,Fone de Ouvido Ultra 4K,Ideal para quem busca conforto e estilo no dia a dia.,4009.97,63
+P100249,Mochila Vintage Automático,A escolha perfeita para otimizar sua rotina de trabalho.,4534.6,107
+P100250,Cadeira Portátil Sem Fio,Design moderno que combina com qualquer ambiente.,4911.28,39
+P100251,Teclado Ergonômico Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,3065.07,27
+P100252,Cafeteira Ultra Ecológico,Design moderno que combina com qualquer ambiente.,229.12,141
+P100253,Mochila Ultra 4K,Durabilidade extrema com acabamento de primeira linha.,911.04,142
+P100254,Smartphone Gamer de Couro,Durabilidade extrema com acabamento de primeira linha.,1143.96,193
+P100255,Mochila Ergonômico de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,3061.11,144
+P100256,Teclado Blindado 4K,Ideal para quem busca conforto e estilo no dia a dia.,4432.11,27
+P100257,Smartphone Portátil de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,2101.05,72
+P100258,Mochila Smart Digital,Durabilidade extrema com acabamento de primeira linha.,3800.46,27
+P100259,Tênis Ultra de Veludo,Alta tecnologia e performance para usuários exigentes.,1763.77,192
+P100260,Teclado Ultra Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,4517.57,21
+P100261,Luminária Ultra Sem Fio,Durabilidade extrema com acabamento de primeira linha.,4380.92,132
+P100262,Cadeira Blindado de Alumínio,Alta tecnologia e performance para usuários exigentes.,4525.76,33
+P100263,Luminária Ergonômico Dobrável,Ideal para quem busca conforto e estilo no dia a dia.,79.06,175
+P100264,Smartphone Minimalista 4K,Design moderno que combina com qualquer ambiente.,1454.16,175
+P100265,Tênis Ultra Ecológico,Alta tecnologia e performance para usuários exigentes.,1819.15,34
+P100266,Luminária Gamer Sem Fio,Ideal para quem busca conforto e estilo no dia a dia.,4927.15,183
+P100267,Mochila Minimalista de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,2018.39,196
+P100268,Cadeira Profissional Dobrável,Durabilidade extrema com acabamento de primeira linha.,4963.78,36
+P100269,Relógio Premium Sem Fio,Design moderno que combina com qualquer ambiente.,4390.87,103
+P100270,Mochila Smart Automático,A escolha perfeita para otimizar sua rotina de trabalho.,1928.27,125
+P100271,Smartphone Ultra Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,1217.14,11
+P100272,Cadeira Ergonômico Digital,Durabilidade extrema com acabamento de primeira linha.,1593.69,85
+P100273,Teclado Minimalista Sem Fio,Design moderno que combina com qualquer ambiente.,4424.07,177
+P100274,Teclado Premium de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,3260.36,155
+P100275,Cafeteira Ergonômico Dobrável,Design moderno que combina com qualquer ambiente.,1251.6,171
+P100276,Monitor Ergonômico Mecânico,Alta tecnologia e performance para usuários exigentes.,2468.99,122
+P100277,Smartphone Vintage Digital,A escolha perfeita para otimizar sua rotina de trabalho.,1088.54,137
+P100278,Luminária Smart Dobrável,Durabilidade extrema com acabamento de primeira linha.,2146.5,15
+P100279,Luminária Smart Digital,Alta tecnologia e performance para usuários exigentes.,1004.09,166
+P100280,Relógio Smart Dobrável,Alta tecnologia e performance para usuários exigentes.,643.29,73
+P100281,Monitor Profissional Digital,Durabilidade extrema com acabamento de primeira linha.,530.43,109
+P100282,Fone de Ouvido Profissional Automático,Durabilidade extrema com acabamento de primeira linha.,850.29,81
+P100283,Teclado Gamer 4K,Ideal para quem busca conforto e estilo no dia a dia.,4003.79,76
+P100284,Relógio Gamer Digital,Ideal para quem busca conforto e estilo no dia a dia.,2538.28,130
+P100285,Cafeteira Profissional Dobrável,Design moderno que combina com qualquer ambiente.,3796.28,41
+P100286,Teclado Premium Automático,Alta tecnologia e performance para usuários exigentes.,162.87,71
+P100287,Luminária Portátil Automático,Design moderno que combina com qualquer ambiente.,1106.76,10
+P100288,Fone de Ouvido Blindado Dobrável,Ideal para quem busca conforto e estilo no dia a dia.,4445.26,111
+P100289,Tênis Portátil Automático,Alta tecnologia e performance para usuários exigentes.,2932.89,117
+P100290,Cadeira Ergonômico Automático,Alta tecnologia e performance para usuários exigentes.,4039.5,94
+P100291,Mochila Ultra Automático,Design moderno que combina com qualquer ambiente.,235.33,19
+P100292,Teclado Premium Sem Fio,Durabilidade extrema com acabamento de primeira linha.,285.64,116
+P100293,Smartphone Ergonômico Ecológico,Alta tecnologia e performance para usuários exigentes.,2569.22,185
+P100294,Cadeira Ultra 4K,Ideal para quem busca conforto e estilo no dia a dia.,3204.04,140
+P100295,Relógio Profissional Automático,Design moderno que combina com qualquer ambiente.,1747.17,99
+P100296,Teclado Ultra 4K,Ideal para quem busca conforto e estilo no dia a dia.,1807.26,69
+P100297,Cafeteira Minimalista de Veludo,Alta tecnologia e performance para usuários exigentes.,2963.53,196
+P100298,Fone de Ouvido Smart Mecânico,Alta tecnologia e performance para usuários exigentes.,4778.45,196
+P100299,Tênis Blindado Sem Fio,Alta tecnologia e performance para usuários exigentes.,3515.94,147
+P100300,Tênis Vintage de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,3161.3,46
+P100301,Cadeira Gamer de Couro,Ideal para quem busca conforto e estilo no dia a dia.,3885.79,153
+P100302,Tênis Vintage Dobrável,Alta tecnologia e performance para usuários exigentes.,2904.7,155
+P100303,Cadeira Smart Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,1401.49,118
+P100304,Monitor Ergonômico de Couro,A escolha perfeita para otimizar sua rotina de trabalho.,878.75,145
+P100305,Teclado Blindado Digital,A escolha perfeita para otimizar sua rotina de trabalho.,4271.52,36
+P100306,Teclado Premium Ecológico,Durabilidade extrema com acabamento de primeira linha.,2552.36,89
+P100307,Relógio Premium de Alumínio,Durabilidade extrema com acabamento de primeira linha.,4083.84,193
+P100308,Teclado Gamer de Couro,A escolha perfeita para otimizar sua rotina de trabalho.,2034.89,161
+P100309,Luminária Premium de Couro,Durabilidade extrema com acabamento de primeira linha.,4865.15,125
+P100310,Fone de Ouvido Blindado Digital,Ideal para quem busca conforto e estilo no dia a dia.,63.28,136
+P100311,Teclado Minimalista Digital,A escolha perfeita para otimizar sua rotina de trabalho.,3894.33,111
+P100312,Luminária Ultra 4K,Design moderno que combina com qualquer ambiente.,4631.68,55
+P100313,Teclado Portátil Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,1571.27,109
+P100314,Monitor Minimalista Mecânico,Durabilidade extrema com acabamento de primeira linha.,4683.99,60
+P100315,Smartphone Profissional de Alumínio,Alta tecnologia e performance para usuários exigentes.,4664.45,200
+P100316,Fone de Ouvido Ergonômico Sem Fio,Ideal para quem busca conforto e estilo no dia a dia.,2041.16,18
+P100317,Teclado Ergonômico de Couro,Alta tecnologia e performance para usuários exigentes.,4192.19,110
+P100318,Monitor Minimalista de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,464.42,71
+P100319,Fone de Ouvido Vintage de Veludo,Durabilidade extrema com acabamento de primeira linha.,4522.78,11
+P100320,Fone de Ouvido Premium Automático,A escolha perfeita para otimizar sua rotina de trabalho.,4017.89,20
+P100321,Luminária Blindado 4K,Design moderno que combina com qualquer ambiente.,219.31,182
+P100322,Cadeira Smart 4K,A escolha perfeita para otimizar sua rotina de trabalho.,4792.08,189
+P100323,Tênis Ultra Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,4372.08,78
+P100324,Monitor Ultra Automático,Ideal para quem busca conforto e estilo no dia a dia.,2883.92,12
+P100325,Cafeteira Ergonômico Digital,Durabilidade extrema com acabamento de primeira linha.,4939.86,120
+P100326,Mochila Blindado Digital,Ideal para quem busca conforto e estilo no dia a dia.,3635.45,31
+P100327,Luminária Portátil de Couro,Design moderno que combina com qualquer ambiente.,559.73,59
+P100328,Smartphone Ultra Mecânico,Ideal para quem busca conforto e estilo no dia a dia.,3878.17,11
+P100329,Tênis Blindado de Alumínio,Durabilidade extrema com acabamento de primeira linha.,407.07,12
+P100330,Monitor Ultra Ecológico,A escolha perfeita para otimizar sua rotina de trabalho.,4655.8,13
+P100331,Teclado Profissional de Alumínio,Durabilidade extrema com acabamento de primeira linha.,4858.76,190
+P100332,Luminária Premium Sem Fio,Durabilidade extrema com acabamento de primeira linha.,2746.17,33
+P100333,Tênis Blindado Automático,Design moderno que combina com qualquer ambiente.,4947.66,60
+P100334,Monitor Minimalista Ecológico,Design moderno que combina com qualquer ambiente.,2977.82,11
+P100335,Luminária Portátil de Alumínio,Design moderno que combina com qualquer ambiente.,569.3,46
+P100336,Cadeira Gamer Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,2045.74,169
+P100337,Cafeteira Smart 4K,Durabilidade extrema com acabamento de primeira linha.,4431.26,174
+P100338,Fone de Ouvido Portátil Digital,Ideal para quem busca conforto e estilo no dia a dia.,4751.69,81
+P100339,Cadeira Blindado Dobrável,Durabilidade extrema com acabamento de primeira linha.,435.36,18
+P100340,Luminária Ergonômico Automático,Alta tecnologia e performance para usuários exigentes.,1253.29,103
+P100341,Luminária Vintage Ecológico,Design moderno que combina com qualquer ambiente.,165.08,63
+P100342,Cadeira Vintage Ecológico,Alta tecnologia e performance para usuários exigentes.,3420.56,107
+P100343,Cadeira Premium Dobrável,Durabilidade extrema com acabamento de primeira linha.,1388.64,116
+P100344,Luminária Ultra Automático,A escolha perfeita para otimizar sua rotina de trabalho.,2044.54,12
+P100345,Teclado Ergonômico Dobrável,Durabilidade extrema com acabamento de primeira linha.,1694.55,106
+P100346,Cafeteira Blindado Automático,A escolha perfeita para otimizar sua rotina de trabalho.,4037.32,164
+P100347,Mochila Vintage Digital,Alta tecnologia e performance para usuários exigentes.,474.67,55
+P100348,Cafeteira Gamer de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,908.91,10
+P100349,Cafeteira Portátil Automático,Design moderno que combina com qualquer ambiente.,719.98,85
+P100350,Luminária Portátil de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,2063.88,78
+P100351,Cafeteira Portátil de Alumínio,Design moderno que combina com qualquer ambiente.,1776.31,47
+P100352,Tênis Vintage de Couro,Ideal para quem busca conforto e estilo no dia a dia.,1373.66,132
+P100353,Fone de Ouvido Ergonômico Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,4164.2,188
+P100354,Monitor Gamer de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,3357.98,131
+P100355,Cafeteira Minimalista Sem Fio,Alta tecnologia e performance para usuários exigentes.,2432.17,24
+P100356,Fone de Ouvido Premium de Couro,Ideal para quem busca conforto e estilo no dia a dia.,751.67,89
+P100357,Monitor Profissional de Couro,A escolha perfeita para otimizar sua rotina de trabalho.,2813.93,75
+P100358,Mochila Minimalista Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,2109.36,137
+P100359,Tênis Vintage Automático,Design moderno que combina com qualquer ambiente.,3821.95,182
+P100360,Fone de Ouvido Profissional Sem Fio,Alta tecnologia e performance para usuários exigentes.,4293.59,103
+P100361,Tênis Vintage Sem Fio,Durabilidade extrema com acabamento de primeira linha.,1721.83,117
+P100362,Cafeteira Vintage Digital,A escolha perfeita para otimizar sua rotina de trabalho.,1315.82,179
+P100363,Relógio Profissional de Veludo,Design moderno que combina com qualquer ambiente.,224.84,185
+P100364,Teclado Minimalista de Veludo,Alta tecnologia e performance para usuários exigentes.,3544.73,173
+P100365,Luminária Portátil Sem Fio,Durabilidade extrema com acabamento de primeira linha.,4608.26,170
+P100366,Luminária Blindado de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,2722.73,23
+P100367,Cadeira Minimalista Mecânico,Ideal para quem busca conforto e estilo no dia a dia.,3019.19,60
+P100368,Monitor Gamer 4K,A escolha perfeita para otimizar sua rotina de trabalho.,4799.88,155
+P100369,Cadeira Portátil 4K,Durabilidade extrema com acabamento de primeira linha.,523.87,197
+P100370,Mochila Premium Digital,Durabilidade extrema com acabamento de primeira linha.,1993.94,26
+P100371,Cadeira Blindado Sem Fio,Ideal para quem busca conforto e estilo no dia a dia.,4618.14,104
+P100372,Luminária Vintage 4K,Design moderno que combina com qualquer ambiente.,1961.5,165
+P100373,Fone de Ouvido Ergonômico de Veludo,Durabilidade extrema com acabamento de primeira linha.,438.68,39
+P100374,Monitor Premium de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,4985.4,196
+P100375,Fone de Ouvido Portátil de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,2716.8,145
+P100376,Monitor Premium Mecânico,Ideal para quem busca conforto e estilo no dia a dia.,2954.4,174
+P100377,Tênis Portátil de Alumínio,Design moderno que combina com qualquer ambiente.,191.69,108
+P100378,Relógio Gamer 4K,Design moderno que combina com qualquer ambiente.,656.16,200
+P100379,Smartphone Premium Automático,Ideal para quem busca conforto e estilo no dia a dia.,4888.98,157
+P100380,Monitor Premium Ecológico,Design moderno que combina com qualquer ambiente.,4450.75,179
+P100381,Monitor Smart Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,4653.55,151
+P100382,Relógio Profissional de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,4245.31,60
+P100383,Luminária Premium de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,3708.2,185
+P100384,Monitor Smart de Couro,Durabilidade extrema com acabamento de primeira linha.,4856.05,47
+P100385,Cafeteira Smart Mecânico,Design moderno que combina com qualquer ambiente.,2289.08,133
+P100386,Relógio Ergonômico 4K,A escolha perfeita para otimizar sua rotina de trabalho.,2749.1,140
+P100387,Teclado Vintage de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,3603.99,55
+P100388,Cadeira Portátil de Couro,A escolha perfeita para otimizar sua rotina de trabalho.,994.25,40
+P100389,Fone de Ouvido Ultra Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,200.83,29
+P100390,Fone de Ouvido Premium Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,1389.75,184
+P100391,Cafeteira Portátil Dobrável,Design moderno que combina com qualquer ambiente.,2292.25,155
+P100392,Relógio Premium Ecológico,Durabilidade extrema com acabamento de primeira linha.,4537.8,113
+P100393,Smartphone Gamer Sem Fio,Ideal para quem busca conforto e estilo no dia a dia.,1255.17,60
+P100394,Luminária Smart de Veludo,Durabilidade extrema com acabamento de primeira linha.,1182.35,200
+P100395,Fone de Ouvido Gamer Dobrável,Alta tecnologia e performance para usuários exigentes.,1826.2,160
+P100396,Cadeira Vintage de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,3990.63,61
+P100397,Teclado Vintage Dobrável,Alta tecnologia e performance para usuários exigentes.,623.47,144
+P100398,Teclado Minimalista Automático,Ideal para quem busca conforto e estilo no dia a dia.,4367.37,73
+P100399,Cafeteira Blindado de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,1278.25,124
+P100400,Mochila Vintage Dobrável,Durabilidade extrema com acabamento de primeira linha.,1613.84,10
+P100401,Cafeteira Premium Digital,Ideal para quem busca conforto e estilo no dia a dia.,4148.62,32
+P100402,Relógio Smart de Alumínio,A escolha perfeita para otimizar sua rotina de trabalho.,1071.1,21
+P100403,Cafeteira Gamer Ecológico,Alta tecnologia e performance para usuários exigentes.,3880.73,13
+P100404,Teclado Ultra de Alumínio,Alta tecnologia e performance para usuários exigentes.,588.34,13
+P100405,Relógio Ultra 4K,Alta tecnologia e performance para usuários exigentes.,3717.17,85
+P100406,Mochila Ergonômico de Veludo,Durabilidade extrema com acabamento de primeira linha.,1356.93,160
+P100407,Cafeteira Vintage Automático,Durabilidade extrema com acabamento de primeira linha.,2427.55,165
+P100408,Smartphone Vintage de Couro,Alta tecnologia e performance para usuários exigentes.,4190.46,50
+P100409,Monitor Portátil de Couro,Alta tecnologia e performance para usuários exigentes.,3342.3,49
+P100410,Tênis Profissional 4K,Durabilidade extrema com acabamento de primeira linha.,1877.25,107
+P100411,Tênis Minimalista de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,3520.8,183
+P100412,Luminária Ergonômico Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,254.11,16
+P100413,Relógio Vintage de Veludo,Alta tecnologia e performance para usuários exigentes.,3785.11,176
+P100414,Fone de Ouvido Blindado Sem Fio,Design moderno que combina com qualquer ambiente.,3158.85,198
+P100415,Monitor Premium Sem Fio,Durabilidade extrema com acabamento de primeira linha.,4227.19,16
+P100416,Cafeteira Ergonômico Ecológico,Durabilidade extrema com acabamento de primeira linha.,997.68,164
+P100417,Relógio Vintage Automático,A escolha perfeita para otimizar sua rotina de trabalho.,2253.25,36
+P100418,Tênis Smart de Couro,Alta tecnologia e performance para usuários exigentes.,943.43,19
+P100419,Teclado Ultra Dobrável,Alta tecnologia e performance para usuários exigentes.,3820.05,140
+P100420,Teclado Ergonômico Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,2324.34,107
+P100421,Mochila Premium Automático,Ideal para quem busca conforto e estilo no dia a dia.,4400.77,60
+P100422,Cadeira Profissional Mecânico,Durabilidade extrema com acabamento de primeira linha.,1419.47,181
+P100423,Fone de Ouvido Ergonômico Mecânico,Design moderno que combina com qualquer ambiente.,468.8,138
+P100424,Luminária Premium de Alumínio,Ideal para quem busca conforto e estilo no dia a dia.,2287.62,130
+P100425,Monitor Minimalista Dobrável,Design moderno que combina com qualquer ambiente.,3668.38,38
+P100426,Luminária Ergonômico Digital,A escolha perfeita para otimizar sua rotina de trabalho.,2344.43,82
+P100427,Teclado Smart Sem Fio,Alta tecnologia e performance para usuários exigentes.,1816.19,79
+P100428,Cadeira Smart de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,703.68,62
+P100429,Relógio Ultra Mecânico,Design moderno que combina com qualquer ambiente.,494.66,166
+P100430,Fone de Ouvido Profissional de Alumínio,Alta tecnologia e performance para usuários exigentes.,350.14,108
+P100431,Relógio Vintage Ecológico,A escolha perfeita para otimizar sua rotina de trabalho.,3537.81,140
+P100432,Mochila Portátil Sem Fio,Durabilidade extrema com acabamento de primeira linha.,394.67,36
+P100433,Teclado Blindado de Veludo,Durabilidade extrema com acabamento de primeira linha.,4226.25,136
+P100434,Luminária Vintage de Alumínio,Design moderno que combina com qualquer ambiente.,2677.15,23
+P100435,Cadeira Premium Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,3402.83,136
+P100436,Fone de Ouvido Portátil de Couro,Durabilidade extrema com acabamento de primeira linha.,4732.8,146
+P100437,Monitor Ultra Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,4431.71,198
+P100438,Tênis Premium Mecânico,Durabilidade extrema com acabamento de primeira linha.,2483.73,142
+P100439,Monitor Ergonômico Dobrável,A escolha perfeita para otimizar sua rotina de trabalho.,3233.99,194
+P100440,Smartphone Ultra Digital,A escolha perfeita para otimizar sua rotina de trabalho.,4579.45,190
+P100441,Cadeira Profissional de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,2335.86,68
+P100442,Luminária Gamer de Veludo,Durabilidade extrema com acabamento de primeira linha.,1406.51,51
+P100443,Smartphone Premium Digital,Durabilidade extrema com acabamento de primeira linha.,1431.27,65
+P100444,Tênis Gamer Digital,Alta tecnologia e performance para usuários exigentes.,2917.21,68
+P100445,Relógio Premium de Couro,Alta tecnologia e performance para usuários exigentes.,1954.21,156
+P100446,Mochila Ultra Sem Fio,A escolha perfeita para otimizar sua rotina de trabalho.,3155.85,163
+P100447,Cadeira Ultra de Couro,Durabilidade extrema com acabamento de primeira linha.,2746.32,78
+P100448,Relógio Vintage Digital,A escolha perfeita para otimizar sua rotina de trabalho.,3599.59,165
+P100449,Fone de Ouvido Premium 4K,A escolha perfeita para otimizar sua rotina de trabalho.,4076.72,50
+P100450,Smartphone Portátil Digital,Design moderno que combina com qualquer ambiente.,1860.45,76
+P100451,Relógio Gamer de Couro,Alta tecnologia e performance para usuários exigentes.,1457.36,55
+P100452,Cafeteira Blindado de Couro,Ideal para quem busca conforto e estilo no dia a dia.,191.96,112
+P100453,Mochila Gamer Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,1331.99,57
+P100454,Luminária Portátil Dobrável,Durabilidade extrema com acabamento de primeira linha.,3784.26,23
+P100455,Monitor Blindado Mecânico,Durabilidade extrema com acabamento de primeira linha.,2177.97,13
+P100456,Mochila Minimalista Digital,Alta tecnologia e performance para usuários exigentes.,3895.56,68
+P100457,Relógio Profissional Sem Fio,Durabilidade extrema com acabamento de primeira linha.,3834.76,91
+P100458,Luminária Smart Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,2979.71,110
+P100459,Fone de Ouvido Blindado Mecânico,Alta tecnologia e performance para usuários exigentes.,2269.87,47
+P100460,Fone de Ouvido Gamer Ecológico,Durabilidade extrema com acabamento de primeira linha.,2068.32,193
+P100461,Mochila Gamer Mecânico,Alta tecnologia e performance para usuários exigentes.,2371.96,170
+P100462,Luminária Smart Ecológico,Durabilidade extrema com acabamento de primeira linha.,1639.85,139
+P100463,Smartphone Vintage Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,3291.12,75
+P100464,Relógio Ultra Ecológico,Ideal para quem busca conforto e estilo no dia a dia.,4112.88,127
+P100465,Teclado Profissional Sem Fio,Design moderno que combina com qualquer ambiente.,448.8,42
+P100466,Cadeira Minimalista Ecológico,Alta tecnologia e performance para usuários exigentes.,1501.82,68
+P100467,Smartphone Minimalista de Alumínio,Design moderno que combina com qualquer ambiente.,3986.68,62
+P100468,Luminária Blindado de Alumínio,Durabilidade extrema com acabamento de primeira linha.,4433.79,118
+P100469,Tênis Premium de Couro,Alta tecnologia e performance para usuários exigentes.,2193.41,75
+P100470,Relógio Profissional Mecânico,Design moderno que combina com qualquer ambiente.,120.48,89
+P100471,Monitor Ultra Mecânico,Alta tecnologia e performance para usuários exigentes.,4219.26,91
+P100472,Cadeira Premium de Veludo,Alta tecnologia e performance para usuários exigentes.,4698.83,116
+P100473,Relógio Premium Mecânico,Design moderno que combina com qualquer ambiente.,942.87,167
+P100474,Fone de Ouvido Premium de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,2086.13,55
+P100475,Monitor Smart Ecológico,Durabilidade extrema com acabamento de primeira linha.,3066.67,198
+P100476,Luminária Minimalista de Alumínio,Design moderno que combina com qualquer ambiente.,328.03,26
+P100477,Teclado Minimalista Dobrável,Alta tecnologia e performance para usuários exigentes.,3888.71,175
+P100478,Cafeteira Vintage Sem Fio,Durabilidade extrema com acabamento de primeira linha.,620.35,41
+P100479,Mochila Ergonômico Ecológico,A escolha perfeita para otimizar sua rotina de trabalho.,4994.46,195
+P100480,Smartphone Smart de Couro,Alta tecnologia e performance para usuários exigentes.,1676.98,70
+P100481,Tênis Portátil 4K,Ideal para quem busca conforto e estilo no dia a dia.,2973.01,127
+P100482,Luminária Ultra Mecânico,Design moderno que combina com qualquer ambiente.,3460.19,176
+P100483,Tênis Profissional Mecânico,Alta tecnologia e performance para usuários exigentes.,2233.73,104
+P100484,Cafeteira Portátil Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,2769.35,76
+P100485,Fone de Ouvido Minimalista Sem Fio,Design moderno que combina com qualquer ambiente.,4033.08,20
+P100486,Teclado Ergonômico de Alumínio,Durabilidade extrema com acabamento de primeira linha.,1576.32,140
+P100487,Cafeteira Ultra Sem Fio,Alta tecnologia e performance para usuários exigentes.,2859.57,171
+P100488,Mochila Blindado de Veludo,Ideal para quem busca conforto e estilo no dia a dia.,4173.75,128
+P100489,Teclado Smart Digital,Durabilidade extrema com acabamento de primeira linha.,1650.0,167
+P100490,Luminária Minimalista Mecânico,Ideal para quem busca conforto e estilo no dia a dia.,3722.65,152
+P100491,Monitor Smart Digital,Ideal para quem busca conforto e estilo no dia a dia.,3918.24,115
+P100492,Cadeira Vintage Dobrável,Durabilidade extrema com acabamento de primeira linha.,3121.36,87
+P100493,Cadeira Blindado de Veludo,Alta tecnologia e performance para usuários exigentes.,4701.0,86
+P100494,Tênis Smart Dobrável,Durabilidade extrema com acabamento de primeira linha.,2697.76,99
+P100495,Smartphone Blindado de Veludo,A escolha perfeita para otimizar sua rotina de trabalho.,4471.25,73
+P100496,Cadeira Ultra Sem Fio,Alta tecnologia e performance para usuários exigentes.,4296.61,134
+P100497,Cadeira Vintage Mecânico,A escolha perfeita para otimizar sua rotina de trabalho.,1442.19,69
+P100498,Monitor Gamer Mecânico,Design moderno que combina com qualquer ambiente.,4794.06,72
+P100499,Mouse Sem Fio Logi,A escolha perfeita para otimizar sua rotina de trabalho.,1560.42,148
+P100500,Teclado Profissional Radgrad,A escolha perfeita para otimizar sua rotina de trabalho.,4615.05,176

@@ -1,0 +1,48 @@
+-- 1. Tabela Clientes
+CREATE TABLE clientes (
+    id_cliente INTEGER PRIMARY KEY,
+    nome_completo VARCHAR(255),
+    email VARCHAR(255),
+    cpf VARCHAR(30),
+    data_cadastro DATE
+);
+
+-- 2. Tabela Pedidos
+CREATE TABLE pedidos (
+    id_pedido INTEGER PRIMARY KEY,
+    data_pedido DATE,
+    status VARCHAR(50),
+    valor_total REAL,
+    id_cliente INTEGER
+);
+
+-- 3. Tabela Produtos
+CREATE TABLE produtos (
+    id_produto VARCHAR(20) PRIMARY KEY,
+    nome VARCHAR(255),
+    descricao VARCHAR(500),
+    preco_atual NUMERIC(10,2),
+    estoque_disponivel INTEGER
+);
+
+-- 4. Tabela Associativa (Onde acontece o N para N)
+CREATE TABLE pedido_produto (
+    id_pedido INTEGER,
+    id_produto VARCHAR(20),
+    PRIMARY KEY (id_pedido, id_produto) -- Chave composta
+);
+
+-- Relação 1:N (Um Cliente tem muitos Pedidos)
+ALTER TABLE pedidos
+ADD CONSTRAINT fk_cliente_pedidos
+FOREIGN KEY (id_cliente) REFERENCES clientes (id_cliente);
+
+-- Relação N:N (Parte 1: Ligar o Pedido aos Itens)
+ALTER TABLE pedido_produto
+ADD CONSTRAINT fk_pedido_item
+FOREIGN KEY (id_pedido) REFERENCES pedidos (id_pedido);
+
+-- Relação N:N (Parte 2: Ligar o Produto aos Itens)
+ALTER TABLE pedido_produto
+ADD CONSTRAINT fk_produto_item
+FOREIGN KEY (id_produto) REFERENCES produtos (id_produto);
